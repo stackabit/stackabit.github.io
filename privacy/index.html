@@ -6,7 +6,7 @@
 
 <section class="doc" id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: October 19, 2026</p>
+<p class="muted">Last updated: December 22, 2026</p>
 
 <p>Stackabit is a supplement reminder app: you add your supplements, and Stackabit sets the times, grouping and warnings. This policy explains what data the app handles, why, and what rights you have.</p>
 
@@ -17,29 +17,31 @@
 <ul>
 <li><strong>Account:</strong> an anonymous user ID created when you start. If you create an account: your email address, or the identifier that Apple or Google gives us (Apple may provide a private relay address).</li>
 <li><strong>Your routine:</strong> wake-up, meal and sleep times; training days, start times and durations; and your device's time zone (for example Europe/Istanbul), not your location.</li>
-<li><strong>Your supplements:</strong> supplement types, brands and product names, doses and units, schedules, stock amounts and personal notes you write.</li>
+<li><strong>Your supplements:</strong> supplement types, brands and product names, doses and units, schedules, stock amounts, personal notes you write and, for scanned products, the barcode and the database the details came from.</li>
 <li><strong>Intake records:</strong> which doses you marked as taken or skipped, and when.</li>
+<li><strong>Crash reports:</strong> if the app crashes or hits an error: the type of error, the place in the app's code, the app version, the phone model and the iOS version.</li>
 <li><strong>Subscription status:</strong> whether your subscription is active (see RevenueCat and Apple below). We never see your payment card.</li>
 </ul>
 <p>Supplement and intake information can reveal something about your health. We treat it as sensitive and use it only to run the app for you.</p>
 
 <h2>3. What we do not do</h2>
 <ul>
-<li>No advertising, no tracking across apps or websites, no analytics or crash-reporting SDKs in the app. Our subscription provider, RevenueCat, processes purchase data in its own dashboard (see section 5).</li>
+<li>No advertising, no tracking across apps or websites, no analytics SDKs in the app. Crash reports are technical only (see Sentry in section 5). Our subscription provider, RevenueCat, processes purchase data in its own dashboard (see section 5).</li>
 <li>We do not sell or rent your data.</li>
 <li>The app does not track calories, macros or food.</li>
 <li>The app does not recommend doses. Doses come from your product label and what you enter.</li>
 </ul>
 
 <h2>4. Why we process it, and the legal basis</h2>
-<p>We process your data to provide the service you asked for: schedules, reminders, stock, history and statistics, and keeping your data when you change phones. Basis: performance of the contract (providing the app), and your explicit consent for health-related information, which you give by entering it. You can withdraw consent at any time by deleting the data or your account.</p>
+<p>We process your data to provide the service you asked for: schedules, reminders, stock, history and statistics, and keeping your data when you change phones. Basis: performance of the contract (providing the app), our legitimate interest in finding and fixing errors (crash reports), and your explicit consent for health-related information, which you give by entering it. You can withdraw consent at any time by deleting the data or your account.</p>
 
 <h2>5. Who else handles data</h2>
 <ul>
 <li><strong>Supabase</strong> (database and sign-in). Your data is stored on servers in Frankfurt, Germany (EU).</li>
-<li><strong>RevenueCat</strong> (subscription management). It receives your app user ID, your purchase status and receipt, and technical request information (such as IP address, app version and country or store). It does not receive your supplements.</li>
+<li><strong>RevenueCat</strong> (subscription management). It receives your app user ID, your purchase status and receipt, and technical request information (such as IP address, app version and country or store). It does not receive your supplements. To show prices on the first screen, it is contacted with a random ID before you start.</li>
 <li><strong>Apple</strong> (App Store payments, Sign in with Apple, TestFlight) and <strong>Google</strong> (Sign in with Google, if you use it). They act under their own privacy policies.</li>
-<li><strong>Open Food Facts</strong> (open product database). If you scan a barcode, the barcode number is sent from your phone to look up the product, so Open Food Facts can see your IP address and that number. The camera is used only to read the barcode; pictures are not stored or uploaded.</li>
+<li><strong>U.S. National Institutes of Health (NIH)</strong>, Dietary Supplement Label Database, and <strong>Open Food Facts</strong> (open product database). If you scan a barcode, the barcode number is sent from your phone to NIH (servers in the United States) and, if it is not found there, to Open Food Facts, so they can see your IP address and that number. Nothing else about you is sent. The camera is used only to read the barcode; pictures are not stored or uploaded.</li>
+<li><strong>Sentry</strong> (crash and error reports, servers in the EU). It receives the technical crash report described in section 2 so that we can fix errors. Your user ID, email address, supplements, doses and notes are not part of the report; error messages are removed on your phone before sending. If the operating system itself stops the app, the report can also contain the system's own technical error text, general device information (such as language, time zone, free memory and battery level) and a random installation number that is not linked to your account. As with any internet connection, Sentry's servers see your IP address when the report arrives; we do not store it with the report.</li>
 <li><strong>Email delivery:</strong> an email service sends you the 6-digit sign-in code if you choose email sign-in.</li>
 </ul>
 <p>Reminders are scheduled on your device and are not sent from our servers.</p>
@@ -48,7 +50,7 @@
 <p>The app stores your language, theme, a cached copy of your latest data (so it opens offline) and unsent changes on your phone. Signing out or deleting your account removes this cache.</p>
 
 <h2>7. How long we keep it</h2>
-<p>We keep your data while your account exists. When you use Settings &rarr; Delete account, your account and all data linked to it are deleted from our database immediately. Copies in the provider's backups may remain for a limited time before they are overwritten. If you added a product for a barcode that was not yet known, its name and brand stay in the shared product catalogue without any link to you (it may be suggested to others who scan the same barcode). Anonymous accounts that never finish setup are deleted automatically after 30 days.</p>
+<p>We keep your data while your account exists. When you use Settings &rarr; Delete account, your account and all data linked to it are deleted from our database immediately. If you use Sign in with Apple, Apple asks you to confirm once more so that we can also end that connection; we do not store any Apple token. Copies in the provider's backups may remain for a limited time before they are overwritten. Products you type in are visible only to you while your account exists. If you typed in a product for a barcode that was not yet known, that entry (name, brand, barcode) stays in our database without any link to you and is not shown to other users. Anonymous accounts that never finish setup are deleted automatically after 30 days.</p>
 <p>Deleting your account does not cancel an App Store subscription; cancel it in your Apple ID settings.</p>
 
 <h2>8. Your rights</h2>
@@ -68,7 +70,7 @@
 
 <section class="doc" id="tr" lang="tr">
 <h1>Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 19 Ekim 2026</p>
+<p class="muted">Son güncelleme: 22 Aralık 2026</p>
 
 <p>Stackabit bir takviye hatırlatıcıdır: takviyelerini eklersin, saatleri, gruplamayı ve uyarıları Stackabit belirler. Bu metin uygulamanın hangi verileri neden işlediğini ve haklarını açıklar.</p>
 
@@ -79,29 +81,31 @@
 <ul>
 <li><strong>Hesap:</strong> başladığında oluşturulan anonim kullanıcı kimliği. Hesap açarsan: e-posta adresin veya Apple ya da Google'ın verdiği tanımlayıcı (Apple gizli bir yönlendirme adresi verebilir).</li>
 <li><strong>Günlük düzenin:</strong> uyanma, yemek ve uyku saatleri; antrenman günleri, başlama saatleri ve süreleri; ayrıca cihazının saat dilimi (örneğin Europe/Istanbul), konumun değil.</li>
-<li><strong>Takviyelerin:</strong> takviye türleri, marka ve ürün adları, dozlar ve birimler, programlar, stok miktarları ve yazdığın kişisel notlar.</li>
+<li><strong>Takviyelerin:</strong> takviye türleri, marka ve ürün adları, dozlar ve birimler, programlar, stok miktarları, yazdığın kişisel notlar ve taranan ürünlerde barkod ile bilginin geldiği veritabanı.</li>
 <li><strong>Alım kayıtları:</strong> hangi dozları ne zaman alındı veya atlandı olarak işaretlediğin.</li>
+<li><strong>Çökme raporları:</strong> uygulama çökerse veya hata verirse: hatanın türü, uygulama kodundaki yeri, uygulama sürümü, telefon modeli ve iOS sürümü.</li>
 <li><strong>Abonelik durumu:</strong> aboneliğinin etkin olup olmadığı (aşağıda RevenueCat ve Apple). Ödeme kartını görmeyiz.</li>
 </ul>
 <p>Takviye ve alım bilgileri sağlığın hakkında bir şey gösterebilir. Bunları hassas sayar ve yalnızca uygulamayı senin için çalıştırmak üzere kullanırız.</p>
 
 <h2>3. Yapmadıklarımız</h2>
 <ul>
-<li>Reklam yok, uygulamalar veya siteler arası takip yok, uygulamada analiz veya hata raporlama SDK'sı yok. Abonelik sağlayıcımız RevenueCat satın alma verisini kendi panosunda işler (bkz. madde 5).</li>
+<li>Reklam yok, uygulamalar veya siteler arası takip yok, uygulamada analiz SDK'sı yok. Çökme raporları yalnızca tekniktir (bkz. madde 5, Sentry). Abonelik sağlayıcımız RevenueCat satın alma verisini kendi panosunda işler (bkz. madde 5).</li>
 <li>Verilerini satmayız veya kiralamayız.</li>
 <li>Uygulama kalori, makro veya yemek takibi yapmaz.</li>
 <li>Uygulama doz önermez. Dozlar ürün etiketinden ve senin girdiğin değerlerden gelir.</li>
 </ul>
 
 <h2>4. Neden işliyoruz, hukuki sebep</h2>
-<p>Verilerini istediğin hizmeti sunmak için işleriz: programlar, hatırlatmalar, stok, geçmiş ve istatistikler, telefon değiştirdiğinde verilerini koruma. Hukuki sebep: sözleşmenin ifası (uygulamanın sunulması) ve sağlıkla ilgili bilgiler için açık rızan; bu rızayı bilgiyi girerek verirsin. Verilerini veya hesabını silerek rızanı istediğin an geri çekebilirsin.</p>
+<p>Verilerini istediğin hizmeti sunmak için işleriz: programlar, hatırlatmalar, stok, geçmiş ve istatistikler, telefon değiştirdiğinde verilerini koruma. Hukuki sebep: sözleşmenin ifası (uygulamanın sunulması), hataları bulup düzeltmedeki meşru menfaatimiz (çökme raporları) ve sağlıkla ilgili bilgiler için açık rızan; bu rızayı bilgiyi girerek verirsin. Verilerini veya hesabını silerek rızanı istediğin an geri çekebilirsin.</p>
 
 <h2>5. Verileri başka kimler işliyor</h2>
 <ul>
 <li><strong>Supabase</strong> (veritabanı ve giriş). Verilerin Frankfurt, Almanya'daki (AB) sunucularda tutulur.</li>
-<li><strong>RevenueCat</strong> (abonelik yönetimi). Uygulama kullanıcı kimliğini, satın alma durumunu ve makbuzunu, ayrıca teknik istek bilgilerini (IP adresi, uygulama sürümü, ülke veya mağaza gibi) alır. Takviyelerini almaz.</li>
+<li><strong>RevenueCat</strong> (abonelik yönetimi). Uygulama kullanıcı kimliğini, satın alma durumunu ve makbuzunu, ayrıca teknik istek bilgilerini (IP adresi, uygulama sürümü, ülke veya mağaza gibi) alır. Takviyelerini almaz. İlk ekranda fiyatları göstermek için, sen başlamadan önce rastgele bir kimlikle bağlanılır.</li>
 <li><strong>Apple</strong> (App Store ödemeleri, Apple ile giriş, TestFlight) ve <strong>Google</strong> (kullanırsan Google ile giriş). Kendi gizlilik politikalarına göre çalışırlar.</li>
-<li><strong>Open Food Facts</strong> (açık ürün veritabanı). Barkod tararsan, ürünü bulmak için barkod numarası telefonundan gönderilir; Open Food Facts IP adresini ve bu numarayı görebilir. Kamera yalnızca barkodu okumak için kullanılır; görüntüler saklanmaz veya yüklenmez.</li>
+<li><strong>ABD Ulusal Sağlık Enstitüleri (NIH)</strong>, takviye etiketi veritabanı (DSLD) ve <strong>Open Food Facts</strong> (açık ürün veritabanı). Barkod tararsan barkod numarası telefonundan NIH'ye (sunucuları ABD'de), orada bulunamazsa Open Food Facts'e gönderilir; IP adresini ve bu numarayı görebilirler. Hakkında başka bir şey gönderilmez. Kamera yalnızca barkodu okumak için kullanılır; görüntüler saklanmaz veya yüklenmez.</li>
+<li><strong>Sentry</strong> (çökme ve hata raporları, sunucuları AB'de). Hataları düzeltebilmemiz için madde 2'de anlatılan teknik çökme raporunu alır. Kullanıcı kimliğin, e-posta adresin, takviyelerin, dozların ve notların raporda yer almaz; hata mesajları gönderilmeden önce telefonunda silinir. Uygulamayı işletim sisteminin kendisi durdurursa rapor ayrıca sistemin kendi teknik hata metnini, genel cihaz bilgilerini (dil, saat dilimi, boş bellek ve pil düzeyi gibi) ve hesabınla bağlantısı olmayan rastgele bir kurulum numarasını içerebilir. Her internet bağlantısında olduğu gibi, rapor ulaşırken Sentry sunucuları IP adresini görür; raporla birlikte saklamayız.</li>
 <li><strong>E-posta gönderimi:</strong> e-postayla girişi seçersen 6 haneli kodu bir e-posta servisi gönderir.</li>
 </ul>
 <p>Hatırlatmalar cihazında planlanır, sunucularımızdan gönderilmez.</p>
@@ -110,7 +114,7 @@
 <p>Uygulama dilini, temayı, en son verilerinin önbelleğini (çevrimdışı açılması için) ve gönderilmemiş değişiklikleri telefonunda saklar. Çıkış yapmak veya hesabı silmek bu önbelleği kaldırır.</p>
 
 <h2>7. Ne kadar süre saklıyoruz</h2>
-<p>Hesabın var olduğu sürece verilerini saklarız. Ayarlar &rarr; Hesabı sil'i kullandığında hesabın ve ona bağlı tüm veriler veritabanımızdan hemen silinir. Sağlayıcının yedeklerindeki kopyalar, üzerine yazılana kadar sınırlı bir süre kalabilir. Daha önce bilinmeyen bir barkod için bir ürün eklediysen, ürün adı ve markası seninle hiçbir bağlantısı olmadan ortak ürün kataloğunda kalır (aynı barkodu tarayan diğer kişilere önerilebilir). Kurulumu hiç tamamlamayan anonim hesaplar 30 gün sonra otomatik silinir.</p>
+<p>Hesabın var olduğu sürece verilerini saklarız. Ayarlar &rarr; Hesabı sil'i kullandığında hesabın ve ona bağlı tüm veriler veritabanımızdan hemen silinir. Apple ile giriş kullanıyorsan, bu bağlantıyı da sonlandırabilmemiz için Apple onayını bir kez daha ister; Apple token'ı saklamayız. Sağlayıcının yedeklerindeki kopyalar, üzerine yazılana kadar sınırlı bir süre kalabilir. Elle yazdığın ürünleri, hesabın var olduğu sürece yalnızca sen görürsün. Daha önce bilinmeyen bir barkod için bir ürün yazdıysan, bu kayıt (ad, marka, barkod) seninle hiçbir bağlantısı olmadan veritabanımızda kalır ve diğer kullanıcılara gösterilmez. Kurulumu hiç tamamlamayan anonim hesaplar 30 gün sonra otomatik silinir.</p>
 <p>Hesabı silmek App Store aboneliğini iptal etmez; aboneliği Apple Kimliği ayarlarından iptal et.</p>
 
 <h2>8. Hakların</h2>
